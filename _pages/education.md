@@ -80,11 +80,10 @@ social: false
     <li class="modern-row">
       <time class="modern-date">09 / 2016 - 06 / 2020</time>
       <div class="modern-row-main">
-        <h2 class="modern-row-title">B.Sc. Information System</h2>
+        <h2 class="modern-row-title">B.Sc. Information System &amp; Computer Science</h2>
         <div class="modern-row-text">
           <p><strong>Sun Yat-sen University</strong>, Guangzhou, China 🇨🇳</p>
           <ul>
-            <li>Minor in Computer Science</li>
             <li>Recipient of <strong>National Scholarship</strong> and <strong>First-Class Scholarship</strong></li>
             <li>Advised by <a href="https://ischool.sysu.edu.cn/zh-hans/teacher/286">Prof. Daifeng Li</a></li>
             <li>GPA: 3.8/4.0 (top 10%)</li>
@@ -93,7 +92,6 @@ social: false
         <div class="modern-chip-list">
           <span>Bachelor Degree</span>
           <a href="https://www.sysu.edu.cn/sysuen/">Sun Yat-sen University</a>
-          <span>Computer Science Minor</span>
           <span>National Scholarship</span>
         </div>
       </div>

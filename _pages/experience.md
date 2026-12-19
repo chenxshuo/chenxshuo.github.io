@@ -33,26 +33,46 @@ social: false
 <section class="modern-section">
   <ol class="modern-list modern-large-list">
     <li class="modern-row">
-      <time class="modern-date">08 / 2026 - Present</time>
+      <time class="modern-date">11 / 2026 - Present</time>
+      <div class="modern-row-main">
+        <h2 class="modern-row-title">Applied Scientist II</h2>
+        <div class="modern-row-text">
+          <p><strong>Amazon</strong>, London, United Kingdom 🇬🇧</p>
+          <ul>
+            <li>Research on Proactive Risk Hunting and Red Teaming on LLMs and Agents</li>
+          </ul>
+        </div>
+        <div class="modern-chip-list">
+          <span>Applied Scientist II</span>
+          <span>Amazon</span>
+          <span>London</span>
+          <span>Risk Hunting</span>
+          <span>Red Teaming</span>
+        </div>
+      </div>
+    </li>
+
+    <li class="modern-row">
+      <time class="modern-date">08 / 2026 - 10 / 2026</time>
       <div class="modern-row-main">
         <h2 class="modern-row-title">Applied Scientist Intern</h2>
         <div class="modern-row-text">
           <p><strong>Microsoft</strong>, London, United Kingdom 🇬🇧</p>
           <ul>
-            <li>Working on Copilot Agent Harness</li>
+            <li>Working on M365 Copilot Agent Harness</li>
           </ul>
         </div>
         <div class="modern-chip-list">
           <span>Applied Scientist Intern</span>
           <span>Microsoft</span>
           <span>London</span>
-          <span>Copilot Agent Harness</span>
+          <span>M365 Copilot Agent Harness</span>
         </div>
       </div>
     </li>
 
     <li class="modern-row">
-      <time class="modern-date">02 / 2023 - Present</time>
+      <time class="modern-date">02 / 2023 - 07 / 2026</time>
       <div class="modern-row-main">
         <h2 class="modern-row-title">Doctoral Researcher</h2>
         <div class="modern-row-text">

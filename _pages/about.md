@@ -24,7 +24,7 @@ social: false  # includes social icons at the bottom of the page
         </span>
         <div class="modern-home-profile-copy">
           <h1 class="modern-home-title">Shuo Chen</h1>
-          <p class="modern-home-role">AI Researcher · LMU Munich / Microsoft</p>
+          <p class="modern-home-role">AI Researcher · Amazon / LMU Munich</p>
           <p class="modern-home-kicker">Agent · M/LLM · AI Safety · Reasoning</p>
         </div>
         <div class="modern-home-profile-actions">
@@ -74,9 +74,11 @@ social: false  # includes social icons at the bottom of the page
       <div class="modern-home-timeline">
         <article>
           <span>2023 - Present</span>
-          <h3>Ph.D. Candidate, Computer Science</h3>
+          <div class="modern-home-timeline-head">
+            <h3>Ph.D. Candidate, Computer Science</h3>
+            <p class="modern-home-org"><a href="https://www.lmu.de/en/" target="_blank" rel="noopener">University of Munich (LMU Munich)</a></p>
+          </div>
           <div class="modern-home-mini-chips">
-            <a href="https://www.lmu.de/en/" target="_blank" rel="noopener">LMU Munich</a>
             <a href="https://www.siemens.com/global/en/company/innovation.html" target="_blank" rel="noopener">Siemens Research</a>
             <a href="https://mcml.ai/" target="_blank" rel="noopener">MCML</a>
             <a href="https://zuseschoolrelai.de/" target="_blank" rel="noopener">relAI</a>
@@ -85,12 +87,24 @@ social: false  # includes social icons at the bottom of the page
         </article>
         <article>
           <span>2020 - 2023</span>
-          <h3>M.Sc. Data Science</h3>
+          <div class="modern-home-timeline-head">
+            <h3>M.Sc. Data Science</h3>
+            <p class="modern-home-org"><a href="https://www.lmu.de/en/" target="_blank" rel="noopener">University of Munich (LMU Munich)</a></p>
+          </div>
           <div class="modern-home-mini-chips">
-            <a href="https://www.lmu.de/en/" target="_blank" rel="noopener">LMU Munich</a>
             <span>Elite Master Project</span>
             <span>SIST Scholarship</span>
-            <span>GPA 1.08/1.0</span>
+          </div>
+        </article>
+        <article>
+          <span>2016 - 2020</span>
+          <div class="modern-home-timeline-head">
+            <h3>B.Sc. Information System &amp; Computer Science</h3>
+            <p class="modern-home-org"><a href="https://www.sysu.edu.cn/sysuen/" target="_blank" rel="noopener">Sun Yat-sen University</a></p>
+          </div>
+          <div class="modern-home-mini-chips">
+            <span>National Scholarship</span>
+            <span>First-Class Scholarship</span>
           </div>
         </article>
       </div>
@@ -102,38 +116,47 @@ social: false  # includes social icons at the bottom of the page
       </div>
       <div class="modern-home-timeline">
         <article>
-          <span>2026 - Present</span>
+          <span>Nov 2026 - Present</span>
+          <h3 class="modern-home-title-with-mark">
+            <img class="modern-home-company-mark modern-home-company-mark--wordmark" src="{{ '/assets/img/company-logos/amazon.svg' | relative_url }}" alt="Amazon" width="72" height="24">
+            Applied Scientist II
+          </h3>
+          <div class="modern-home-mini-chips">
+            <span>London</span>
+            <span>Risk Hunting</span>
+            <span>Red Teaming</span>
+          </div>
+        </article>
+        <article>
+          <span>Aug 2026 - Oct 2026</span>
           <h3 class="modern-home-title-with-mark">
             <img class="modern-home-company-mark" src="{{ '/assets/img/company-logos/microsoft.svg' | relative_url }}" alt="Microsoft" width="24" height="24">
             Applied Scientist Intern
           </h3>
           <div class="modern-home-mini-chips">
-            <span>Microsoft</span>
             <span>London</span>
-            <span>Copilot Agent Harness</span>
+            <span>M365 Copilot Agent Harness</span>
           </div>
         </article>
         <article>
-          <span>2023 - Present</span>
+          <span>Feb 2023 - Jul 2026</span>
           <h3 class="modern-home-title-with-mark">
             <img class="modern-home-company-mark modern-home-company-mark--wordmark" src="{{ '/assets/img/company-logos/siemens.svg' | relative_url }}" alt="Siemens" width="72" height="24">
             Doctoral Researcher
           </h3>
           <div class="modern-home-mini-chips">
-            <a href="https://www.siemens.com/global/en/company/innovation.html" target="_blank" rel="noopener">Siemens Research</a>
             <span>Munich</span>
             <span>Robust AI</span>
             <span>Reliable AI Systems</span>
           </div>
         </article>
         <article>
-          <span>2024 - 2025</span>
+          <span>Nov 2024 - May 2025</span>
           <h3 class="modern-home-title-with-mark">
             <img class="modern-home-company-mark modern-home-company-mark--wordmark" src="{{ '/assets/img/company-logos/amazon.svg' | relative_url }}" alt="Amazon" width="72" height="24">
             Applied Scientist Intern
           </h3>
           <div class="modern-home-mini-chips">
-            <span>Amazon</span>
             <span>Berlin</span>
             <span>Applied AI Systems</span>
             <span>Research Internship</span>
@@ -157,11 +180,19 @@ social: false  # includes social icons at the bottom of the page
         </div>
         <ul class="modern-home-news">
           <li class="modern-home-search-item">
+            <time datetime="2026-11">Nov 2026</time>
+            <div class="modern-home-catalog-tags"><span>Experience</span><span>Red Teaming</span></div>
+            <span class="modern-home-news-title-with-mark">
+              <img class="modern-home-company-mark modern-home-company-mark--wordmark" src="{{ '/assets/img/company-logos/amazon.svg' | relative_url }}" alt="Amazon" width="72" height="24">
+              <span>I joined <strong>Amazon London</strong> as an Applied Scientist II, working on proactive risk hunting and red teaming for LLMs and agents.</span>
+            </span>
+          </li>
+          <li class="modern-home-search-item">
             <time datetime="2026-08-01">Aug 1, 2026</time>
             <div class="modern-home-catalog-tags"><span>Experience</span><span>Agents</span></div>
             <span class="modern-home-news-title-with-mark">
               <img class="modern-home-company-mark" src="{{ '/assets/img/company-logos/microsoft.svg' | relative_url }}" alt="Microsoft" width="24" height="24">
-              <span>I joined <strong>Microsoft London</strong> as an Applied Scientist Intern, working on Copilot Agent Harness.</span>
+              <span>I joined <strong>Microsoft London</strong> as an Applied Scientist Intern, working on M365 Copilot Agent Harness.</span>
             </span>
           </li>
           <li class="modern-home-search-item">

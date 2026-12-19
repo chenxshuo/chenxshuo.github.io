@@ -598,7 +598,7 @@ html[data-theme="dark"] .modern-home-hero::before {
 
   article {
     display: grid;
-    grid-template-columns: 7.2rem minmax(0, 1fr);
+    grid-template-columns: 9.5rem minmax(0, 1fr);
     gap: 1rem;
     padding: 1rem 0 1.08rem;
     border-bottom: 1px solid rgba(35, 31, 25, 0.08);
@@ -623,6 +623,24 @@ html[data-theme="dark"] .modern-home-hero::before {
     display: flex;
     align-items: center;
     gap: 0.56rem;
+  }
+
+  .modern-home-org {
+    margin: 0.22rem 0 0;
+    color: #5c564c;
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 1.35;
+  }
+
+  .modern-home-org a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+
+  .modern-home-org a:hover {
+    color: #151515 !important;
+    text-decoration: underline !important;
   }
 
   .modern-home-mini-chips {
@@ -932,6 +950,7 @@ html[data-theme="dark"] body.modern-home-page .modern-home-collaboration h2 {
   color: #f3efe5;
 }
 
+html[data-theme="dark"] body.modern-home-page .modern-home-org,
 html[data-theme="dark"] body.modern-home-page .modern-home-role,
 html[data-theme="dark"] body.modern-home-page .modern-home-section-link,
 html[data-theme="dark"] body.modern-home-page .modern-home-search-status {
@@ -965,6 +984,7 @@ html[data-theme="dark"] body.modern-home-page .modern-home-button i {
   color: #f3efe5;
 }
 
+html[data-theme="dark"] body.modern-home-page .modern-home-org a:hover,
 html[data-theme="dark"] body.modern-home-page .modern-home-button:hover,
 html[data-theme="dark"] body.modern-home-page .modern-home-chip:hover,
 html[data-theme="dark"] body.modern-home-page .modern-home-mini-chips a:hover {
